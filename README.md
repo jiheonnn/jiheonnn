@@ -42,17 +42,23 @@
 <div align="center">
 
   <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=jiheonnn&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-    alt="Jiheon's GitHub stats"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiheonnn&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Top languages"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jiheonnn&theme=tokyonight"
+    alt="Jiheon's GitHub profile summary"
   />
 
   <br />
+
+  <img
+    height="200"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jiheonnn&theme=tokyonight"
+    alt="Top languages by repository"
+  />
+
+  <img
+    height="200"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jiheonnn&theme=tokyonight"
+    alt="GitHub profile stats"
+  />
 
   <img
     src="https://streak-stats.demolab.com?user=jiheonnn&theme=tokyonight&hide_border=true"
@@ -70,20 +76,7 @@
 
 ## Featured Projects
 
-<div align="center">
-
-  <a href="https://github.com/jiheonnn/workville">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=jiheonnn&repo=workville&theme=tokyonight&hide_border=true"
-      alt="workville repository card"
-    />
-  </a>
-  <a href="https://github.com/jiheonnn/flutter_packages">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=jiheonnn&repo=flutter_packages&theme=tokyonight&hide_border=true"
-      alt="flutter_packages repository card"
-    />
-  </a>
-
-</div>
-
+| Project | Description | Stack |
+| --- | --- | --- |
+| [workville](https://github.com/jiheonnn/workville) | 팀원들의 업무 현황을 재밌게 볼 수 있는 프로젝트입니다. | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> |
+| [flutter_packages](https://github.com/jiheonnn/flutter_packages) | Flutter/Dart 패키지 코드를 살펴보고 다룬 저장소입니다. | <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" /> |
